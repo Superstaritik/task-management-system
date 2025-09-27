@@ -1,0 +1,29 @@
+# ----------------------------------------------------------------------
+# NODE/PYTHON DEPENDENCIES AND BUILD ARTIFACTS
+# ----------------------------------------------------------------------
+
+# 1. Dependencies (Node.js)
+node_modules
+
+# 2. Build and Compiled Output (Node/Python)
+/dist
+/build
+/out
+/coverage
+*.log
+npm-debug.log*
+
+# Python specific ignores (अगर आप Python इस्तेमाल करते हैं)
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+
+# 3. Environment Variables (सबसे ज़रूरी: इसमें secrets होते हैं)
+.env
+.env.local
+.env.*.local
+
+# 4. Database Files
+*.sqlite
+*.db
