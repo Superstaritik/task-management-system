@@ -41,7 +41,6 @@ const Register = () => {
     });
     
     if (result.success) {
-      // Navigate to home or login page after successful registration
       navigate('/login'); 
     } else {
       setError(result.message || 'Registration failed. Please try again.');
@@ -53,10 +52,8 @@ const Register = () => {
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100 p-4">
       <div className="max-w-md w-full bg-white shadow-2xl rounded-xl p-8 space-y-8 transform transition duration-500 hover:scale-[1.01]">
-        
-        {/* Header/Title Section */}
+ 
         <div className="text-center">
-          {/* Add an icon here if desired */}
           <h2 className="mt-4 text-center text-3xl font-extrabold text-gray-900">
             Get Started! 🚀
           </h2>
@@ -66,8 +63,7 @@ const Register = () => {
         </div>
         
         <form className="space-y-6" onSubmit={handleSubmit}>
-          
-          {/* Error Message */}
+
           {error && (
             <div className="bg-red-50 border border-red-300 text-red-700 px-4 py-3 rounded-lg text-sm transition-opacity duration-300">
               {error}
@@ -75,7 +71,7 @@ const Register = () => {
           )}
           
           <div className="space-y-4">
-            {/* Username Input */}
+
             <div>
               <label htmlFor="username" className="sr-only">Username</label>
               <input
@@ -90,8 +86,6 @@ const Register = () => {
                 onChange={handleChange}
               />
             </div>
-
-            {/* Email Input */}
             <div>
               <label htmlFor="email" className="sr-only">Email address</label>
               <input
@@ -106,8 +100,7 @@ const Register = () => {
                 onChange={handleChange}
               />
             </div>
-            
-            {/* Password Input */}
+
             <div>
               <label htmlFor="password" className="sr-only">Password</label>
               <input
@@ -122,8 +115,6 @@ const Register = () => {
                 onChange={handleChange}
               />
             </div>
-
-            {/* Confirm Password Input */}
             <div>
               <label htmlFor="confirmPassword" className="sr-only">Confirm Password</label>
               <input
@@ -140,7 +131,7 @@ const Register = () => {
             </div>
           </div>
 
-          {/* Create Account Button */}
+
           <div>
             <button
               type="submit"
@@ -152,7 +143,7 @@ const Register = () => {
           </div>
         </form>
 
-        {/* Footer Link */}
+
         <div className="text-center text-sm">
           <p className="text-gray-600">
             Already have an account?
